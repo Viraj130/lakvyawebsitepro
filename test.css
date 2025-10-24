@@ -1,0 +1,12 @@
+.team-card {
+  background-color: chartreuse;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  border: 3px solid blue;
+  box-shadow: 1px 3px 5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* line-height: 1.8; */
+  /* margin-bottom: var(--space-24); */
